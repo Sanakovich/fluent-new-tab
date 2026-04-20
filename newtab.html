@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>New Tab - Fluent Design</title>
+  <link rel="stylesheet" href="styles/newtab_fluent2.css">
+</head>
+<body>
+  <!-- Background -->
+  <div id="background-container"></div>
+
+  <!-- Main Container -->
+  <div class="container">
+    <!-- Clock & Date -->
+    <div class="time-section">
+      <div id="clock" class="clock">00:00</div>
+      <div id="date" class="date">Loading...</div>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-section">
+      <div class="search-container">
+        <svg class="search-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10.5 2C15.7467 2 20 6.25329 20 11.5C20 13.9318 19.2181 16.1835 17.9069 17.9989L21.8536 21.9456C22.0488 22.1408 22.0488 22.4574 21.8536 22.6526C21.6708 22.8354 21.4147 22.9146 21.1716 22.8781L21.0644 22.8536C20.8646 22.666 20.7794 22.3799 20.8868 22.1304L20.9143 22.0682L17.0187 18.1726C15.1895 19.2723 12.9933 19.9999 10.5 19.9999C5.25329 19.9999 1 15.7467 1 10.5C1 5.25329 5.25329 2 10.5 2ZM10.5 3.5C6.08172 3.5 2.5 7.08172 2.5 11.5C2.5 15.9183 6.08172 19.5 10.5 19.5C14.9183 19.5 18.5 15.9183 18.5 11.5C18.5 7.08172 14.9183 3.5 10.5 3.5Z" fill="currentColor"/>
+        </svg>
+        <input type="text" id="search-input" class="search-input" placeholder="Search...">
+        <select id="search-engine-select" class="search-engine-select">
+          <option value="google">Google</option>
+          <option value="bing">Bing</option>
+          <option value="custom">Custom</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="links-section">
+      <div id="quick-links" class="quick-links"></div>
+      <button id="add-link-btn" class="add-link-btn">+ Add Site</button>
+    </div>
+  </div>
+
+  <!-- Floating Buttons -->
+  <button id="show-gallery-btn" class="floating-btn floating-gallery-btn" title="Change Wallpaper">
+    <svg class="fluent-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M3 5.75C3 4.23122 4.23122 3 5.75 3h12.5C19.7688 3 21 4.23122 21 5.75v12.5C21 19.7688 19.7688 21 18.25 21H5.75C4.23122 21 3 19.7688 3 18.25V5.75ZM4.5 5.75C4.5 4.92157 5.17157 4.25 6 4.25h12c.8284 0 1.5.67157 1.5 1.5v12c0 .8284-.6716 1.5-1.5 1.5H6c-.82843 0-1.5-.6716-1.5-1.5V5.75ZM6.75 8.5C6.75 7.94772 7.19772 7.5 7.75 7.5C8.30228 7.5 8.75 7.94772 8.75 8.5C8.75 9.05228 8.30228 9.5 7.75 9.5C7.19772 9.5 6.75 9.05228 6.75 8.5ZM4.5 14.6L9.41418 9.68582C9.78033 9.31967 10.3746 9.31967 10.7408 9.68582L19.5 18.4449V18.25C19.5 17.4216 18.8284 16.75 18 16.75H6C5.17157 16.75 4.5 17.4216 4.5 18.25V14.6Z" fill="currentColor"/>
+    </svg>
+  </button>
+
+  <button id="add-category-btn" class="floating-btn floating-add-category-btn" title="Add Category">
+    <svg class="fluent-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M11.5 2C11.7761 2 12 2.22386 12 2.5V11H20.5C20.7761 11 21 11.2239 21 11.5C21 11.7761 20.7761 12 20.5 12H12V20.5C12 20.7761 11.7761 21 11.5 21C11.2239 21 11 20.7761 11 20.5V12H2.5C2.22386 12 2 11.7761 2 11.5C2 11.2239 2.22386 11 2.5 11H11V2.5C11 2.22386 11.2239 2 11.5 2Z" fill="currentColor"/>
+    </svg>
+  </button>
+
+  <button id="settings-btn" class="floating-btn floating-settings-btn" title="Settings">
+    <svg class="fluent-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 2C12.5523 2 13 2.44772 13 3V4.07107C14.1652 4.55964 15.1228 5.38198 15.7071 6.39052C15.8946 6.71639 15.7915 7.12491 15.4657 7.3124C15.1398 7.49989 14.7313 7.39681 14.5438 7.07094C14.0838 6.3103 13.3939 5.72616 12.5604 5.41858C11.8689 5.16003 11.1 5.16003 10.4085 5.41858C9.57502 5.72616 8.88517 6.3103 8.42516 7.07094C8.23767 7.39681 7.82916 7.49989 7.50329 7.3124C7.17742 7.12491 7.07434 6.71639 7.26183 6.39052C7.84607 5.38198 8.80366 4.55964 9.96893 4.07107V3C9.96893 2.44772 10.4166 2 10.9689 2H12ZM2.16667 10.5C2.62391 10.5 3 10.8761 3 11.3333V12.6667C3 13.1239 2.62391 13.5 2.16667 13.5C1.70942 13.5 1.33333 13.1239 1.33333 12.6667V11.3333C1.33333 10.8761 1.70942 10.5 2.16667 10.5ZM21.8333 10.5C22.2906 10.5 22.6667 10.8761 22.6667 11.3333V12.6667C22.6667 13.1239 22.2906 13.5 21.8333 13.5C21.3761 13.5 21 13.1239 21 12.6667V11.3333C21 10.8761 21.3761 10.5 21.8333 10.5ZM9.96893 19.9289V21C9.96893 21.5523 10.4166 22 10.9689 22H12C12.5523 22 13 21.5523 13 21V19.9289C14.1652 19.4404 15.1228 18.618 15.7071 17.6095C15.8946 17.2836 15.7915 16.8751 15.4657 16.6876C15.1398 16.5001 14.7313 16.6032 14.5438 16.9291C14.0838 17.6897 13.3939 18.2738 12.5604 18.5814C11.8689 18.84 11.1 18.84 10.4085 18.5814C9.57502 18.2738 8.88517 17.6897 8.42516 16.9291C8.23767 16.6032 7.82916 16.5001 7.50329 16.6876C7.17742 16.8751 7.07434 17.2836 7.26183 17.6095C7.84607 18.618 8.80366 19.4404 9.96893 19.9289ZM12 6.5C13.933 6.5 15.5 8.067 15.5 10C15.5 11.933 13.933 13.5 12 13.5C10.067 13.5 8.5 11.933 8.5 10C8.5 8.067 10.067 6.5 12 6.5ZM12 8C10.8954 8 10 8.89543 10 10C10 11.1046 10.8954 12 12 12C13.1046 12 14 11.1046 14 10C14 8.89543 13.1046 8 12 8Z" fill="currentColor"/>
+    </svg>
+  </button>
+
+  <!-- Settings Panel -->
+  <div id="settings-panel" class="settings-panel hidden">
+    <div class="panel-header">
+      <h3>Settings</h3>
+      <button id="close-settings" class="close-btn">×</button>
+    </div>
+    <div class="settings-content">
+      <div class="setting-item">
+        <label>Custom Background URL:</label>
+        <input type="text" id="bg-url-input" placeholder="https://example.com/image.jpg">
+        <button id="save-bg-btn" class="btn-primary">Save</button>
+      </div>
+      <div class="setting-item">
+        <label>Background Type:</label>
+        <div class="button-group">
+          <button class="bg-type-btn" data-type="cover" title="Cover" aria-label="Cover">
+            <svg class="btn-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 5C3 3.89543 3.89543 3 5 3H19C20.1046 3 21 3.89543 21 5V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V5ZM5 4.5C4.72386 4.5 4.5 4.72386 4.5 5V19C4.5 19.2761 4.72386 19.5 5 19.5H19C19.2761 19.5 19.5 19.2761 19.5 19V5C19.5 4.72386 19.2761 4.5 19 4.5H5Z" fill="currentColor"/>
+            </svg>
+            <span class="btn-label">Cover</span>
+          </button>
+          <button class="bg-type-btn" data-type="contain" title="Contain" aria-label="Contain">
+            <svg class="btn-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 5C3 3.89543 3.89543 3 5 3H19C20.1046 3 21 3.89543 21 5V9C21 9.27614 20.7761 9.5 20.5 9.5C20.2239 9.5 20 9.27614 20 9V5C20 4.44772 19.5523 4 19 4H5C4.44772 4 4 4.44772 4 5V19C4 19.5523 4.44772 20 5 20H15C15.2761 20 15.5 20.2239 15.5 20.5C15.5 20.7761 15.2761 21 15 21H5C3.89543 21 3 20.1046 3 19V5ZM16.5 11.5C16.5 10.1193 17.6193 9 19 9C20.3807 9 21.5 10.1193 21.5 11.5C21.5 12.8807 20.3807 14 19 14C17.6193 14 16.5 12.8807 16.5 11.5Z" fill="currentColor"/>
+            </svg>
+            <span class="btn-label">Contain</span>
+          </button>
+          <button class="bg-type-btn" data-type="tile" title="Tile" aria-label="Tile">
+            <svg class="btn-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2 3C2 1.89543 2.89543 1 4 1H10C11.1046 1 12 1.89543 12 3V9C12 10.1046 11.1046 11 10 11H4C2.89543 11 2 10.1046 2 9V3ZM4 2.5C3.72386 2.5 3.5 2.72386 3.5 3V9C3.5 9.27614 3.72386 9.5 4 9.5H10C10.2761 9.5 10.5 9.27614 10.5 9V3C10.5 2.72386 10.2761 2.5 10 2.5H4ZM14 3C14 1.89543 14.8954 1 16 1H22C23.1046 1 24 1.89543 24 3V9C24 10.1046 23.1046 11 22 11H16C14.8954 11 14 10.1046 14 9V3ZM16 2.5C15.7239 2.5 15.5 2.72386 15.5 3V9C15.5 9.27614 15.7239 9.5 16 9.5H22C22.2761 9.5 22.5 9.27614 22.5 9V3C22.5 2.72386 22.2761 2.5 22 2.5H16ZM2 15C2 13.8954 2.89543 13 4 13H10C11.1046 13 12 13.8954 12 15V21C12 22.1046 11.1046 23 10 23H4C2.89543 23 2 22.1046 2 21V15ZM4 14.5C3.72386 14.5 3.5 14.7239 3.5 15V21C3.5 21.2761 3.72386 21.5 4 21.5H10C10.2761 21.5 10.5 21.2761 10.5 21V15C10.5 14.7239 10.2761 14.5 10 14.5H4ZM16 15C14.8954 15 14 15.8954 14 17V21C14 22.1046 14.8954 23 16 23H22C23.1046 23 24 22.1046 24 21V17C24 15.8954 23.1046 15 22 15H16ZM15.5 17C15.5 16.7239 15.7239 16.5 16 16.5H22C22.2761 16.5 22.5 16.7239 22.5 17V21C22.5 21.2761 22.2761 21.5 22 21.5H16C15.7239 21.5 15.5 21.2761 15.5 21V17Z" fill="currentColor"/>
+            </svg>
+            <span class="btn-label">Tile</span>
+          </button>
+        </div>
+      </div>
+      <div class="setting-item">
+        <label class="checkbox-label">
+          <input type="checkbox" id="clock-format" class="fluent-checkbox">
+          <span class="checkbox-custom"></span>
+          <span class="checkbox-text">12-hour Format</span>
+        </label>
+      </div>
+      <div class="setting-item">
+        <label class="checkbox-label">
+          <input type="checkbox" id="show-seconds-checkbox" class="fluent-checkbox">
+          <span class="checkbox-custom"></span>
+          <span class="checkbox-text">Show Seconds</span>
+        </label>
+      </div>
+      <div class="setting-item">
+        <label for="clock-font-select">Clock Font:</label>
+        <select id="clock-font-select" class="fluent-select">
+          <option value="segoe-ui">Segoe UI (System)</option>
+          <option value="inter">Inter (Modern)</option>
+          <option value="ibm-plex-mono">IBM Plex Mono (Digital)</option>
+        </select>
+      </div>
+      <div class="setting-item">
+        <label>Logo.dev API Key:</label>
+        <input type="password" id="logo-api-key" placeholder="Enter your logo.dev API key">
+        <small style="color: #666; font-size: 12px; margin-top: 4px; display: block;">Get your key at <a href="https://logo.dev" target="_blank" style="color: #0078d4;">logo.dev</a></small>
+      </div>
+      <div class="setting-item">
+        <button id="reset-btn" class="btn-secondary">Reset to Default</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="scripts/newtab.js"></script>
+</body>
+</html>
